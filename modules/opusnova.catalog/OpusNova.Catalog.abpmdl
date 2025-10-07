@@ -1,0 +1,66 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "OpusNova.Catalog.Domain": {
+      "path": "src/OpusNova.Catalog.Domain/OpusNova.Catalog.Domain.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.Application.Contracts": {
+      "path": "src/OpusNova.Catalog.Application.Contracts/OpusNova.Catalog.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.Application": {
+      "path": "src/OpusNova.Catalog.Application/OpusNova.Catalog.Application.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.EntityFrameworkCore": {
+      "path": "src/OpusNova.Catalog.EntityFrameworkCore/OpusNova.Catalog.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.HttpApi": {
+      "path": "src/OpusNova.Catalog.HttpApi/OpusNova.Catalog.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.HttpApi.Client": {
+      "path": "src/OpusNova.Catalog.HttpApi.Client/OpusNova.Catalog.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.Blazor": {
+      "path": "src/OpusNova.Catalog.Blazor/OpusNova.Catalog.Blazor.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.Blazor.WebAssembly": {
+      "path": "src/OpusNova.Catalog.Blazor.WebAssembly/OpusNova.Catalog.Blazor.WebAssembly.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.TestBase": {
+      "path": "test/OpusNova.Catalog.TestBase/OpusNova.Catalog.TestBase.abppkg",
+      "folder": "test"
+    },
+    "OpusNova.Catalog.EntityFrameworkCore.Tests": {
+      "path": "test/OpusNova.Catalog.EntityFrameworkCore.Tests/OpusNova.Catalog.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "OpusNova.Catalog.Domain.Tests": {
+      "path": "test/OpusNova.Catalog.Domain.Tests/OpusNova.Catalog.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "OpusNova.Catalog.Application.Tests": {
+      "path": "test/OpusNova.Catalog.Application.Tests/OpusNova.Catalog.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "OpusNova.Catalog.Domain.Shared": {
+      "path": "src/OpusNova.Catalog.Domain.Shared/OpusNova.Catalog.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "OpusNova.Catalog.Installer": {
+       "path": "src/OpusNova.Catalog.Installer/OpusNova.Catalog.Installer.abppkg",
+       "folder": "src"
+    }
+  }
+}

@@ -11,6 +11,10 @@
     "OpusNova": {
       "path": "OpusNova.abpmdl",
       "folder": "main"
+    },
+    "OpusNova.Catalog": {
+      "path": "modules/opusnova.catalog/OpusNova.Catalog.abpmdl",
+      "folder": "modules"
     }
   },
   "runProfiles": {

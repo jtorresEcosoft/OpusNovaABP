@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "OpusNova.Blazor.Client": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:55181;http://localhost:55182"
+    }
+  }
+}
