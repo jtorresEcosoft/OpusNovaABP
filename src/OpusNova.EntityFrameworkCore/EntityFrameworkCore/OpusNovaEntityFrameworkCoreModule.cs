@@ -1,3 +1,4 @@
+using OpusNova.Catalog.EntityFrameworkCore;
 using System;
 using Microsoft.Extensions.DependencyInjection;
 using Volo.Abp.Uow;
@@ -18,6 +19,7 @@ using Volo.Abp.Studio;
 namespace OpusNova.EntityFrameworkCore;
 
 [DependsOn(
+    typeof(CatalogEntityFrameworkCoreModule),
     typeof(OpusNovaDomainModule),
     typeof(AbpPermissionManagementEntityFrameworkCoreModule),
     typeof(AbpSettingManagementEntityFrameworkCoreModule),

@@ -1,4 +1,5 @@
-﻿using Localization.Resources.AbpUi;
+using OpusNova.Catalog;
+using Localization.Resources.AbpUi;
 using OpusNova.Localization;
 using Volo.Abp.Account;
 using Volo.Abp.SettingManagement;
@@ -12,6 +13,7 @@ using Volo.Abp.TenantManagement;
 namespace OpusNova;
 
  [DependsOn(
+    typeof(CatalogHttpApiModule),
     typeof(OpusNovaApplicationContractsModule),
     typeof(AbpPermissionManagementHttpApiModule),
     typeof(AbpSettingManagementHttpApiModule),

@@ -39,6 +39,10 @@
       "version": "9.3.5",
       "isInstalled": true,
       "creationTime": "10/06/2025 16:15:32 +00:00"
+    },
+    "OpusNova.Catalog": {
+      "path": "modules/opusnova.catalog/OpusNova.Catalog.abpmdl",
+      "isInstalled": true
     }
   },
   "folders": {

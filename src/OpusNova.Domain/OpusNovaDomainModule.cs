@@ -1,3 +1,4 @@
+using OpusNova.Catalog;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using OpusNova.Localization;
@@ -21,6 +22,7 @@ using Volo.Abp.TenantManagement;
 namespace OpusNova;
 
 [DependsOn(
+    typeof(CatalogDomainModule),
     typeof(OpusNovaDomainSharedModule),
     typeof(AbpAuditLoggingDomainModule),
     typeof(AbpCachingModule),

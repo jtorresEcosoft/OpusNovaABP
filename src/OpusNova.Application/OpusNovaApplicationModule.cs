@@ -1,4 +1,5 @@
-﻿using Volo.Abp.PermissionManagement;
+using OpusNova.Catalog;
+using Volo.Abp.PermissionManagement;
 using Volo.Abp.SettingManagement;
 using Volo.Abp.Account;
 using Volo.Abp.Identity;
@@ -10,6 +11,7 @@ using Volo.Abp.TenantManagement;
 namespace OpusNova;
 
 [DependsOn(
+    typeof(CatalogApplicationModule),
     typeof(OpusNovaDomainModule),
     typeof(OpusNovaApplicationContractsModule),
     typeof(AbpPermissionManagementApplicationModule),

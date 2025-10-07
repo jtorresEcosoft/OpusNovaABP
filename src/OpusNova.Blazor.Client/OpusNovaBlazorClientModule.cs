@@ -1,4 +1,5 @@
-﻿using System;
+using OpusNova.Catalog.Blazor.WebAssembly;
+using System;
 using System.Net.Http;
 using Blazorise.Bootstrap5;
 using Blazorise.Icons.FontAwesome;
@@ -27,6 +28,7 @@ using Volo.Abp.Identity.Blazor.WebAssembly;
 namespace OpusNova.Blazor.Client;
 
 [DependsOn(
+    typeof(CatalogBlazorWebAssemblyModule),
     typeof(AbpSettingManagementBlazorWebAssemblyModule),
     typeof(AbpFeatureManagementBlazorWebAssemblyModule),
     typeof(AbpAutofacWebAssemblyModule),

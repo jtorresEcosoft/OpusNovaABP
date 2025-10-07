@@ -1,4 +1,5 @@
-﻿using Microsoft.Extensions.DependencyInjection;
+using OpusNova.Catalog;
+using Microsoft.Extensions.DependencyInjection;
 using Volo.Abp.Account;
 using Volo.Abp.Modularity;
 using Volo.Abp.PermissionManagement;
@@ -11,6 +12,7 @@ using Volo.Abp.TenantManagement;
 namespace OpusNova;
 
 [DependsOn(
+    typeof(CatalogHttpApiClientModule),
     typeof(OpusNovaApplicationContractsModule),
     typeof(AbpPermissionManagementHttpApiClientModule),
     typeof(AbpFeatureManagementHttpApiClientModule),

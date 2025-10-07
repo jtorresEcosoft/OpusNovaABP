@@ -1,3 +1,4 @@
+using OpusNova.Catalog.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Volo.Abp.AuditLogging.EntityFrameworkCore;
 using OpusNova.Books;
@@ -68,6 +69,8 @@ public class OpusNovaDbContext :
     protected override void OnModelCreating(ModelBuilder builder)
     {
         base.OnModelCreating(builder);
+
+        builder.ConfigureCatalog();
 
         /* Include modules to your migration db context */
 
